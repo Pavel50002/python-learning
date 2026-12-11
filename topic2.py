@@ -85,3 +85,216 @@ if task_status_3 == 'Можно тестировать':
     print('Пора тестировать задачу!')
 else:
       print('Задача ещё не передана в тестирование!')
+
+#Урок 5 Множественные ветвления
+password_symbols = 0
+
+if password_symbols < 0:
+    print('Ошибка!')
+else:
+    if password_symbols == 0:
+        print('Введите пароль')
+    else:
+        if password_symbols < 8:
+            print('Пароль слишком короткий!')
+        else:
+            if password_symbols > 15:
+                print('Пароль слишком длинный!')
+            else:
+                print('Всё в порядке!')
+
+if password_symbols < 0:
+    print('Ошибка!')
+elif password_symbols == 0:
+    print('Введите пароль')
+elif password_symbols < 8:
+    print('Пароль слишком короткий!')
+elif password_symbols > 15:
+    print('Пароль слишком длинный!')
+else:
+    # Если не сработало ни одно условие в предыдущем коде - выполняется код в блоке else
+    print('Всё в порядке!')
+
+
+#Гости играли в игру, где нужно разбиться на команды. Первая команда выиграла три раза и вторая три раза. Сравни результаты двух команд: пусть программа напишет, кто выиграл в итоге.
+
+#Допиши код, чтобы вывести на экран результат. Используй переменные team1_wins и team2_wins — общее количество побед первой и второй команды. Ещё пригодятся операторы «больше», «меньше» и «равно».
+
+team1_wins = 3
+team2_wins = 3
+ 
+if team1_wins > team2_wins:
+    print('Победила команда 1')
+elif team2_wins > team1_wins:
+    print('Победила команда 2')
+else:
+    print('Победила дружба')
+
+#В прошлой теме тебе уже удалось определить, можно ли начинать тестировать задачу. Можно сделать этот код еще лучше: выводить более подробные статусы.
+
+
+
+task_status_1 = 'Можно тестировать'
+task_status_2 = 'Открыта'
+task_status_3 = 'В работе'
+ 
+if task_status_1 == 'Можно тестировать':
+    print('Пора тестировать задачу!')
+elif task_status_1 == 'В работе':
+    print('Задача ещё находится в работе')
+else:
+    print('Разработчик ещё не приступал к работе над задачей')
+ 
+if task_status_2 == 'Можно тестировать':
+    print('Пора тестировать задачу!')
+elif task_status_2 == 'В работе':
+    print('Задача ещё находится в работе')
+else:
+    print('Разработчик ещё не приступал к работе над задачей')
+ 
+if task_status_3 == 'Можно тестировать':
+    print('Пора тестировать задачу!')
+elif task_status_3 == 'В работе':
+    print('Задача ещё находится в работе')
+else:
+    print('Разработчик ещё не приступал к работе над задачей')
+
+
+#Представь, что ты проверяешь кнопки на сайте. Они должны быть разных цветов. В зависимости от цвета кнопка делает разное:
+
+#синий — сохранить;
+#жёлтый — перейти на следующую страницу;
+#красный — закрыть страницу.
+#Допиши код, который по цвету кнопки определяет, что она делает:
+
+
+
+button_color = 'красный'
+ 
+if button_color == 'синий':
+    print('Это кнопка сохранения')
+elif button_color == 'жёлтый':
+    print('Это кнопка перехода на следующую страницу')
+elif button_color == 'красный':
+    print('Это кнопка закрытия страницы')
+else:
+    print('Такой кнопки на сайте нет!')
+
+#Урок 6 Логические операции
+print((3 < 4) and (2 < 3));
+# программа выведет true: оба операнда истинны
+
+
+#Несколько человек играют в игру, где каждый получает баллы. Каждая переменная playerN означает количество баллов игрока под номером N. Например, player1 — результат первого игрока.
+
+#Переменная record хранит значение предыдущего рекорда.
+
+#Заполни ..., чтобы выражения были правильными. Используй знаки >, < и оператор and.
+
+#Допустим, что «ничьей» тут быть не может: либо один выиграл, либо другой.
+
+player1 = 20
+player2 = 15
+record = 21
+ 
+if player1 > player2 and player1 > record:
+    print('Игрок 1 занял первое место и поставил новый рекорд!')
+elif player1 < player2 and player2 > record:
+    print('Игрок 2 занял первое место и поставил новый рекорд!')
+elif  player1 > player2:
+    print('Игрок 1 занял первое место!')
+else:
+    print('Игрок 2 занял первое место!')
+
+#В ходе матча-реванша получились новые результаты.
+
+#Заполни ..., чтобы код выполнился верно. Используй знаки >, < и оператор or.
+
+
+
+player1 = 22
+player2 = 23
+record = 21
+ 
+if player1 > record or player2 > record:
+    print('У нас новый рекорд!')
+    if  player1 > player2:
+        print('Игрок 1 занял первое место!')
+    else:
+        print('Игрок 2 занял первое место!')
+
+#Урок 7 Приоритет логических операторов
+x = 44
+
+if not x > 40:
+    print("Выражение вернуло True!")
+else:
+    print("Выражение вернуло False!")
+
+
+if not x > 40 or x < 45 and x != 42:
+    print("Выражение вернуло True!")
+else:
+    print("Выражение вернуло False!")
+
+# Передадим в программу данные
+beaufort = 6        # Сильный ветер — по шкале Бофорта
+is_raining = False  # Дождя нет
+temperature = 16    # Не жарко
+ 
+if not is_raining or beaufort <= 4 and temperature > 22:
+    print('Идём гулять, на улице хорошо')
+else:
+    print('Сидим дома, читаем Практикум')
+
+# Передадим в программу данные
+beaufort = 6  # Сильный ветер
+is_raining = False  # Дождя нет
+temperature = 16
+ 
+if (not is_raining or beaufort <= 4) and temperature > 22:
+    print('Идём гулять, на улице хорошо')
+else:
+    print('Сидим дома, читаем Практикум')
+
+chinese = False
+seafood = False
+italian = True
+ 
+if chinese or not seafood and italian:
+    print('Заказываем итальянскую пасту!')
+
+chinese = False
+seafood = False
+italian = True
+ 
+if not (chinese or seafood) and italian:
+    print('Заказываем итальянскую пасту!')
+
+tomatoes = True
+meat = False
+cream_souce = True
+bacon = True
+ 
+if (tomatoes and meat) or (cream_souce and bacon):
+    if tomatoes and meat:
+        print('Закажем болоньезе')
+    else:
+        print('Закажем карбонару')
+else:
+    print('Придётся заказать что-то ещё')
+
+
+weather_is_good = True
+running_outdoors = False
+skating_indoors = True 
+ 
+if (weather_is_good or running_outdoors) and skating_indoors:    
+    if weather_is_good and running_outdoors:      
+        print('Пойдём бегать!')  
+    elif skating_indoors:      
+        print('Пойдём кататься на скейтах!')  
+    else:      
+        print('Посидим и поиграем в настолки!')
+else:   
+    print('Давай придумаем что-то ещё')
